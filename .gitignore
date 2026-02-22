@@ -1,0 +1,6 @@
+.env
+*.key
+auth.json
+/tmp/
+node_modules/
+*.log
